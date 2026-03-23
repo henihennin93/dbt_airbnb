@@ -1,0 +1,57 @@
+Running with dbt=1.11.7
+[[33mWARNING[0m][MissingPlusPrefixDeprecation]: Deprecated functionality
+Missing '+' prefix on `select` found at `project1.+ grants.select` in file
+`/Users/michaelburakowski/PycharmProjects/Project1/project1/dbt_project.yml`.
+Hierarchical config values without a '+' prefix are deprecated in
+dbt_project.yml.
+Registered adapter: snowflake=1.11.3
+Found 8 models, 1 analysis, 6 data tests, 1 operation, 2 snapshots, 1 seed, 3 sources, 644 macros, 1 unit test
+
+Concurrency: 1 threads (target='dev')
+
+1 of 1 START hook: project1.on-run-start.0 ..................................... [RUN]
+1 of 1 OK hook: project1.on-run-start.0 ........................................ [[32mOK[0m in 0.56s]
+
+1 of 18 START seed file DEV.seed_full_moon_dates ............................... [RUN]
+1 of 18 OK loaded seed file DEV.seed_full_moon_dates ........................... [[32mINSERT 272[0m in 2.35s]
+2 of 18 START snapshot DEV.scd_raw_listing ..................................... [RUN]
+2 of 18 OK snapshotted DEV.scd_raw_listing ..................................... [[32mSUCCESS 0[0m in 3.65s]
+3 of 18 START snapshot DEV.src_host_snapshot ................................... [RUN]
+3 of 18 OK snapshotted DEV.src_host_snapshot ................................... [[32mSUCCESS 0[0m in 2.96s]
+4 of 18 START sql table model DEV.dim_hosts_cleansed ........................... [RUN]
+4 of 18 OK created sql table model DEV.dim_hosts_cleansed ...................... [[32mSUCCESS 14111[0m in 1.51s]
+5 of 18 START sql view model DEV.dim_listings_cleansing ........................ [RUN]
+5 of 18 OK created sql view model DEV.dim_listings_cleansing ................... [[32mSUCCESS 1[0m in 0.93s]
+6 of 18 START sql incremental model DEV.fct_reviews ............................ [RUN]
+6 of 18 OK created sql incremental model DEV.fct_reviews ....................... [[32mSUCCESS 0[0m in 2.42s]
+7 of 18 START test not_null_dim_hosts_cleansed_host_id ......................... [RUN]
+7 of 18 PASS not_null_dim_hosts_cleansed_host_id ............................... [[32mPASS[0m in 0.23s]
+8 of 18 START test unique_dim_hosts_cleansed_host_id ........................... [RUN]
+8 of 18 PASS unique_dim_hosts_cleansed_host_id ................................. [[32mPASS[0m in 0.61s]
+9 of 18 START test dim_listings_night .......................................... [RUN]
+9 of 18 PASS dim_listings_night ................................................ [[32mPASS[0m in 0.17s]
+10 of 18 START test not_null_dim_listings_cleansing_listing_id ................. [RUN]
+10 of 18 PASS not_null_dim_listings_cleansing_listing_id ....................... [[32mPASS[0m in 0.24s]
+11 of 18 START test unique_dim_listings_cleansing_listing_id ................... [RUN]
+11 of 18 PASS unique_dim_listings_cleansing_listing_id ......................... [[32mPASS[0m in 0.16s]
+12 of 18 START unit_test mart_fullmoon_review::unit_test_full_moon ............. [RUN]
+12 of 18 PASS mart_fullmoon_review::unit_test_full_moon ........................ [[32mPASS[0m in 1.15s]
+14 of 18 START sql table model DEV.mart_fullmoon_review ........................ [RUN]
+14 of 18 OK created sql table model DEV.mart_fullmoon_review ................... [[32mSUCCESS 409698[0m in 3.38s]
+13 of 18 START sql table model DEV.dim_listing_w_hosts ......................... [RUN]
+13 of 18 OK created sql table model DEV.dim_listing_w_hosts .................... [[32mSUCCESS 17499[0m in 2.48s]
+15 of 18 START test consistent_created_at ...................................... [RUN]
+15 of 18 PASS consistent_created_at ............................................ [[32mPASS[0m in 0.38s]
+
+Finished running 1 incremental model, 1 project hook, 1 seed, 2 snapshots, 3 table models, 6 data tests, 1 unit test, 1 view model in 0 hours 0 minutes and 25.36 seconds (25.36s).
+
+[32mCompleted successfully[0m
+
+Done. PASS=16 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=16
+[[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingPlusPrefixDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
