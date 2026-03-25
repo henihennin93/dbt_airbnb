@@ -1,0 +1,52 @@
+[0m11:05:26.731903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ad30500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d8bb350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d8bb0e0>]}
+
+
+============================== 11:05:26.738932 | 6be9b925-018a-45f4-be96-079576fae7eb ==============================
+[0m11:05:26.738932 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:05:26.739853 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'use_experimental_parser': 'False', 'debug': 'False', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt init --skip-profile-setup project1', 'log_path': 'logs', 'empty': 'None', 'partial_parse': 'True', 'warn_error': 'None', 'write_json': 'True', 'introspect': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'printer_width': '80', 'quiet': 'False', 'target_path': 'None', 'static_parser': 'True', 'profiles_dir': '/Users/michaelburakowski/.dbt', 'version_check': 'True'}
+[0m11:05:26.767721 [debug] [MainThread]: Starter project path: /Users/michaelburakowski/PycharmProjects/Project1/venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:05:26.777776 [info ] [MainThread]: 
+Your new dbt project "project1" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:05:26.820553 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.1942989, "process_in_blocks": "0", "process_kernel_time": 0.37312, "process_mem_max_rss": "100163584", "process_out_blocks": "0", "process_user_time": 1.80161}
+[0m11:05:26.821279 [debug] [MainThread]: Command `dbt init` succeeded at 11:05:26.821141 after 0.20 seconds
+[0m11:05:26.821691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d8561b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d857ad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d8e5c10>]}
+[0m11:05:26.822322 [debug] [MainThread]: Flushing usage events
+[0m11:05:27.402805 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:13:24.594359 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105c1a2a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10631b3b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10631b140>]}
+
+
+============================== 11:13:24.602618 | 72599e1b-0fad-4c8a-a508-19f733333b53 ==============================
+[0m11:13:24.602618 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:13:24.603359 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'warn_error': 'None', 'quiet': 'False', 'indirect_selection': 'eager', 'version_check': 'True', 'use_colors': 'True', 'log_format': 'default', 'log_path': 'logs', 'static_parser': 'True', 'debug': 'False', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'empty': 'None', 'write_json': 'True', 'no_print': 'None', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/michaelburakowski/.dbt', 'introspect': 'True', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'partial_parse': 'True'}
+[0m11:13:24.631066 [info ] [MainThread]: dbt version: 1.11.7
+[0m11:13:24.631536 [info ] [MainThread]: python version: 3.12.10
+[0m11:13:24.631859 [info ] [MainThread]: python path: /Users/michaelburakowski/PycharmProjects/Project1/venv/bin/python3.12
+[0m11:13:24.632187 [info ] [MainThread]: os info: macOS-26.2-x86_64-i386-64bit
+[0m11:13:25.159186 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:13:25.159796 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:13:25.160169 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:13:25.249540 [info ] [MainThread]: Using profiles dir at /Users/michaelburakowski/.dbt
+[0m11:13:25.250016 [info ] [MainThread]: Using profiles.yml file at /Users/michaelburakowski/.dbt/profiles.yml
+[0m11:13:25.250354 [info ] [MainThread]: Using dbt_project.yml file at /Users/michaelburakowski/PycharmProjects/Project1/dbt_project.yml
+[0m11:13:25.250728 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m11:13:25.255945 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.76823944, "process_in_blocks": "0", "process_kernel_time": 0.529627, "process_mem_max_rss": "122597376", "process_out_blocks": "0", "process_user_time": 2.144483}
+[0m11:13:25.257435 [debug] [MainThread]: Command `dbt debug` failed at 11:13:25.257105 after 0.77 seconds
+[0m11:13:25.258011 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105152720>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106acd5b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1062e9220>]}
+[0m11:13:25.258491 [debug] [MainThread]: Flushing usage events
+[0m11:13:25.881504 [debug] [MainThread]: An error was encountered while trying to flush usage events

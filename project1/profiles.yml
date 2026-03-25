@@ -1,4 +1,4 @@
-airbnb:
+project1:
   outputs:
     dev:
       type: snowflake
